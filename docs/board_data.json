@@ -8674,7 +8674,7 @@
    "aliases": [],
    "image": "adafruit_macropad_rp2040.jpg",
    "mcu": "rp2040",
-   "name": "Adafruit Macropad RP2040",
+   "name": "Adafruit MacroPad RP2040",
    "objects": {
     "display": {
      "names": [
@@ -36284,7 +36284,7 @@
   },
   "elecrow_crowpanel_2_13_epaper": {
    "aliases": [],
-   "image": null,
+   "image": "elecrow_crowpanel_2_13_epaper.jpg",
    "mcu": "ESP32S3",
    "name": "CrowPanel 2.13 EPaper",
    "objects": {
@@ -69325,7 +69325,7 @@
   },
   "m5stack_atoms3r": {
    "aliases": [],
-   "image": null,
+   "image": "m5stack_atoms3r.jpg",
    "mcu": "ESP32S3",
    "name": "M5Stack AtomS3R",
    "objects": {
@@ -93228,19 +93228,19 @@
     {
      "mcu_pin": "GPIO8",
      "names": [
-      "BUTTON_CLK"
+      "SWITCH_CLK"
      ]
     },
     {
      "mcu_pin": "GPIO9",
      "names": [
-      "BUTTON_LATCH"
+      "SWITCH_LATCH"
      ]
     },
     {
      "mcu_pin": "GPIO10",
      "names": [
-      "BUTTON_OUT"
+      "SWITCH_OUT"
      ]
     },
     {
@@ -101069,7 +101069,7 @@
      "mcu_pin": "PA08",
      "names": [
       "D0",
-      "A4",
+      "A2",
       "SDA"
      ]
     },
@@ -101141,7 +101141,7 @@
      "mcu_pin": "PA06",
      "names": [
       "D4",
-      "A2",
+      "A4",
       "TX",
       "MOSI"
      ]
@@ -126311,7 +126311,7 @@
   },
   "unexpectedmaker_feathers3d": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_feathers3d.jpg",
    "mcu": "ESP32S3",
    "name": "FeatherS3[D]",
    "objects": {
@@ -127389,7 +127389,7 @@
   },
   "unexpectedmaker_pros3d": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_pros3d.jpg",
    "mcu": "ESP32S3",
    "name": "ProS3[D]",
    "objects": {
@@ -128027,7 +128027,7 @@
   },
   "unexpectedmaker_tinyc6d": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_tinyc6d.jpg",
    "mcu": "ESP32C6",
    "name": "TinyC6[D]",
    "objects": {
@@ -128693,7 +128693,7 @@
   },
   "unexpectedmaker_tinypicod": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_tinypicod.jpg",
    "mcu": "ESP32-PICO-D4",
    "name": "TinyPICO[D]",
    "objects": {
@@ -129316,7 +129316,7 @@
   },
   "unexpectedmaker_tinys3d": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_tinys3d.jpg",
    "mcu": "ESP32S3",
    "name": "TinyS3[D]",
    "objects": {
@@ -130966,6 +130966,445 @@
      "mcu_pin": "GPIO18",
      "names": [
       "LCD_DC"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": []
+  },
+  "waveshare_esp32_s3_amoled_175": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S3",
+   "name": "Waveshare ESP32-S3-Touch-AMOLED-1.75",
+   "objects": {
+    "display": {
+     "names": [
+      "DISPLAY"
+     ],
+     "size": {
+      "color_depth": 16,
+      "height": 466,
+      "width": 466
+     },
+     "variant": "display"
+    },
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO14",
+      "sda": "GPIO15"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": {
+     "available": false,
+     "names": [],
+     "note": "pins configured in mpconfigboard.h but not exposed as board.X",
+     "pins": {
+      "rx": "GPIO44",
+      "tx": "GPIO43"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "BOOT",
+      "BUTTON"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "TP_INT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO40",
+     "names": [
+      "TP_RESET"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "IMU_INT2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO42",
+     "names": [
+      "I2S_MCLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "I2S_BCLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO45",
+     "names": [
+      "I2S_WS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "I2S_DOUT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "I2S_DIN"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO46",
+     "names": [
+      "PA_CTRL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "LCD_CS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO38",
+     "names": [
+      "LCD_CLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "LCD_D0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "LCD_D1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "LCD_D2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "LCD_D3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "LCD_RESET"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "LCD_TE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "TX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "SDIO_CLK",
+      "SD_SCK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "SDIO_CMD",
+      "SD_MOSI"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "SDIO_D0",
+      "SD_MISO"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO41",
+     "names": [
+      "SD_CS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "IO17"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "IO18"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": []
+  },
+  "waveshare_esp32_s3_amoled_175c": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S3",
+   "name": "Waveshare ESP32-S3-Touch-AMOLED-1.75C",
+   "objects": {
+    "display": {
+     "names": [
+      "DISPLAY"
+     ],
+     "size": {
+      "color_depth": 16,
+      "height": 466,
+      "width": 466
+     },
+     "variant": "display"
+    },
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO14",
+      "sda": "GPIO15"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": {
+     "available": false,
+     "names": [],
+     "note": "pins configured in mpconfigboard.h but not exposed as board.X",
+     "pins": {
+      "rx": "GPIO44",
+      "tx": "GPIO43"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "BOOT",
+      "BUTTON"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "PWR_BUTTON"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "TP_INT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "TP_RESET"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "IMU_INT1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "I2S_MCLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "I2S_BCLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO45",
+     "names": [
+      "I2S_WS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "I2S_DOUT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "I2S_DIN"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO46",
+     "names": [
+      "PA_CTRL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "LCD_CS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO38",
+     "names": [
+      "LCD_CLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "LCD_D0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "LCD_D1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "LCD_D2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "LCD_D3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "LCD_RESET"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "LCD_TE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "TX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "IO17"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "IO18"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "IO39"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO40",
+     "names": [
+      "IO40"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO41",
+     "names": [
+      "IO41"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO42",
+     "names": [
+      "IO42"
      ]
     }
    ],
@@ -142994,8 +143433,8 @@
    "unmapped": []
   }
  },
- "cp_sha": "8373f3b",
- "generated": "2026-11-16T06:26:46Z",
+ "cp_sha": "dcbc2e4",
+ "generated": "2026-11-30T06:25:31Z",
  "skipped": {
   "adafruit_circuitplayground_bluefruit_zephyr": {
    "port": "zephyr-cp",
@@ -143025,6 +143464,14 @@
    "port": "zephyr-cp",
    "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
   },
+  "adafruit_metro_ch32v407_zephyr": {
+   "port": "zephyr-cp",
+   "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
+  },
+  "adafruit_metro_ch32v467_zephyr": {
+   "port": "zephyr-cp",
+   "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
+  },
   "adafruit_metro_m7_airlift_zephyr": {
    "port": "zephyr-cp",
    "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
@@ -143050,6 +143497,14 @@
    "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
   },
   "native_native_sim_lfs": {
+   "port": "zephyr-cp",
+   "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
+  },
+  "native_native_sim_lvgl": {
+   "port": "zephyr-cp",
+   "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
+  },
+  "native_native_sim_lvgl_asan": {
    "port": "zephyr-cp",
    "reason": "non-classic layout (no pins.c/mpconfigboard.h)"
   },
