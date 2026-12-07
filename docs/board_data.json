@@ -6,17 +6,7 @@
    "mcu": "ESP32-C3FH4",
    "name": "01Space 0.42 OLED ESP32C3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 1,
-      "height": 40,
-      "width": 72
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -119,7 +109,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "0xcb_gemini": {
    "aliases": [],
@@ -2048,17 +2040,7 @@
    "mcu": "ESP32S3",
    "name": "Adafruit Camera",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -2283,7 +2265,8 @@
    ],
    "port": "espressif",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },"
+    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "adafruit_feather_esp32_v2": {
@@ -2921,17 +2904,7 @@
    "mcu": "ESP32S2",
    "name": "Adafruit Feather ESP32-S2 Reverse TFT",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -3170,7 +3143,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_feather_esp32s2_tft": {
    "aliases": [],
@@ -3178,17 +3153,7 @@
    "mcu": "ESP32S2",
    "name": "Adafruit Feather ESP32-S2 TFT",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -3414,7 +3379,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_feather_esp32s3_4mbflash_2mbpsram": {
    "aliases": [],
@@ -3846,17 +3813,7 @@
    "mcu": "ESP32S3",
    "name": "Adafruit Feather ESP32-S3 Reverse TFT",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -4095,7 +4052,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_feather_esp32s3_tft": {
    "aliases": [],
@@ -4103,17 +4062,7 @@
    "mcu": "ESP32S3",
    "name": "Adafruit Feather ESP32-S3 TFT",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -4339,7 +4288,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_feather_huzzah32": {
    "aliases": [],
@@ -5224,13 +5175,7 @@
    "mcu": "rp2040",
    "name": "Adafruit Feather RP2040 DVI",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "framebuffer_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -5458,7 +5403,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_feather_rp2040_prop_maker": {
    "aliases": [],
@@ -7063,13 +7010,7 @@
    "mcu": "rp2040",
    "name": "Adafruit Floppsy RP2040",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "framebuffer_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -7256,7 +7197,8 @@
    "unmapped": [
     "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_DC), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_DC) },",
     "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_CS), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_CS) },",
-    "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_BACKLIGHT), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_BACKLIGHT) },"
+    "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_BACKLIGHT), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_BACKLIGHT) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "adafruit_fruit_jam": {
@@ -7611,17 +7553,7 @@
    "mcu": "ESP32S2",
    "name": "Adafruit FunHouse",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -7822,7 +7754,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_huzzah32_breakout": {
    "aliases": [],
@@ -8670,23 +8604,90 @@
    "port": "nordic",
    "unmapped": []
   },
+  "adafruit_light_path_menorah": {
+   "aliases": [],
+   "image": null,
+   "mcu": "rp2040",
+   "name": "Adafruit Light Path Menorah",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C",
+      "STEMMA_I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO19",
+      "sda": "GPIO18"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": null
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "USB_SELECTED"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "NEOPIXEL_POWER"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "NEOPIXEL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "BUTTON_NIGHT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "BUTTON_SCENE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO19",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO29",
+     "names": [
+      "VOLTAGE_MONITOR"
+     ]
+    }
+   ],
+   "port": "raspberrypi",
+   "unmapped": []
+  },
   "adafruit_macropad_rp2040": {
    "aliases": [],
    "image": "adafruit_macropad_rp2040.jpg",
    "mcu": "rp2040",
    "name": "Adafruit MacroPad RP2040",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 1,
-      "height": 64,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -8883,7 +8884,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_magtag_2.9_grayscale": {
    "aliases": [],
@@ -8891,17 +8894,7 @@
    "mcu": "ESP32S2",
    "name": "Adafruit MagTag",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 128,
-      "width": 296
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -9076,7 +9069,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "adafruit_matrixportal_s3": {
    "aliases": [],
@@ -11135,6 +11130,304 @@
    ],
    "port": "atmel-samd",
    "unmapped": []
+  },
+  "adafruit_newxie_nine": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S3",
+   "name": "Adafruit Newxie Nine",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C",
+      "STEMMA_I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO21",
+      "sda": "GPIO18"
+     }
+    },
+    "spi": {
+     "available": true,
+     "names": [
+      "SPI"
+     ],
+     "note": null,
+     "pins": {
+      "clock": "GPIO34",
+      "mosi": "GPIO33"
+     }
+    },
+    "stemma_i2c": null,
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO44",
+      "tx": "GPIO43"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "BUTTON",
+      "BOOT",
+      "BOOT0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO42",
+     "names": [
+      "NEOPIXEL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO47",
+     "names": [
+      "TOUCH_IRQ"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO34",
+     "names": [
+      "SCK",
+      "TFT_SCK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO33",
+     "names": [
+      "MOSI",
+      "TFT_MOSI"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "TFT_SCK2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "TFT_MOSI2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "TFT_DC"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO41",
+     "names": [
+      "CS1",
+      "TFT_CS1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO46",
+     "names": [
+      "BL1",
+      "TFT_BL1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO48",
+     "names": [
+      "CS2",
+      "TFT_CS2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO45",
+     "names": [
+      "BL2",
+      "TFT_BL2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "CS3",
+      "TFT_CS3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "BL3",
+      "TFT_BL3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "CS4",
+      "TFT_CS4"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "BL4",
+      "TFT_BL4"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "CS5",
+      "TFT_CS5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "BL5",
+      "TFT_BL5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "CS6",
+      "TFT_CS6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "BL6",
+      "TFT_BL6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "CS7",
+      "TFT_CS7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "BL7",
+      "TFT_BL7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "CS8",
+      "TFT_CS8"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "BL8",
+      "TFT_BL8"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "CS9",
+      "TFT_CS9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "BL9",
+      "TFT_BL9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "SD_CS",
+      "SD_DAT3",
+      "SD_D3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO37",
+     "names": [
+      "SD_SCK",
+      "SD_CLK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO38",
+     "names": [
+      "SD_MOSI",
+      "SD_CMD"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO36",
+     "names": [
+      "SD_MISO",
+      "SD_DAT0",
+      "SD_D0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO35",
+     "names": [
+      "SD_DAT1",
+      "SD_D1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO40",
+     "names": [
+      "SD_DAT2",
+      "SD_D2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "TX"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_displays[0]) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAYS), MP_ROM_PTR(&displays_tuple) },"
+   ]
   },
   "adafruit_p4gpio": {
    "aliases": [],
@@ -22533,17 +22826,7 @@
    "mcu": "rp2040",
    "name": "Brad\u00e1n Lane STUDIO Explorer Badge",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 200,
-      "width": 200
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -22799,7 +23082,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "brainboardz_neuron": {
    "aliases": [],
@@ -28206,17 +28491,7 @@
    "mcu": "nRF52840",
    "name": "Adafruit CLUE nRF52840 Express",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -28497,7 +28772,9 @@
     }
    ],
    "port": "nordic",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "columbia-dsl-sensor": {
    "aliases": [],
@@ -34988,17 +35265,7 @@
    "mcu": "ESP32S3",
    "name": "uGame S3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -35164,7 +35431,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "doit_esp32_devkit_v1": {
    "aliases": [],
@@ -36441,17 +36710,7 @@
    "mcu": "ESP32",
    "name": "Elecrow CrowPanel",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 24,
-      "height": 480,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -36688,7 +36947,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "elecrow_crowpanel_4_2_epaper": {
    "aliases": [],
@@ -36696,13 +36957,7 @@
    "mcu": "ESP32S3",
    "name": "CrowPanel 4.2 EPaper",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": false,
@@ -36949,7 +37204,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "electrolama_minik": {
    "aliases": [],
@@ -42195,13 +42452,7 @@
    "mcu": "ESP32S31",
    "name": "ESP32-S31-Korvo-1",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -42269,7 +42520,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espressif_esp32s3_box": {
    "aliases": [],
@@ -42277,17 +42530,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-Box-2.5",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -42491,7 +42734,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espressif_esp32s3_box_3": {
    "aliases": [],
@@ -42499,17 +42744,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-Box-3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -42707,7 +42942,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espressif_esp32s3_box_lite": {
    "aliases": [],
@@ -42715,17 +42952,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-Box-Lite",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -42929,7 +43156,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espressif_esp32s3_devkitc_1_n16": {
    "aliases": [],
@@ -44913,13 +45142,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-DevKitC-1-N8R8-with-HACKTABLET",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -45180,7 +45403,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_green), MP_ROM_PTR(&tft_g_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_blue), MP_ROM_PTR(&tft_b_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_PINS), MP_ROM_PTR(&tft_dict) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings800_dict) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings800_dict) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "espressif_esp32s3_devkitm_1_n8": {
@@ -45448,17 +45672,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-EYE",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -45616,7 +45830,8 @@
    ],
    "port": "espressif",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },"
+    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "espressif_esp32s3_lcd_ev": {
@@ -45625,13 +45840,7 @@
    "mcu": "ESP32S3",
    "name": "Espressif-ESP32-S3-LCD-EV-Board",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -45725,7 +45934,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&tft_timings_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_IO_EXPANDER), MP_ROM_PTR(&tft_io_expander_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_SCL), MP_ROM_PTR(DEFAULT_I2C_BUS_SCL) },",
-    "{ MP_ROM_QSTR(MP_QSTR_SDA), MP_ROM_PTR(DEFAULT_I2C_BUS_SDA) },"
+    "{ MP_ROM_QSTR(MP_QSTR_SDA), MP_ROM_PTR(DEFAULT_I2C_BUS_SDA) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "espressif_esp32s3_lcd_ev_v1.5": {
@@ -45734,13 +45944,7 @@
    "mcu": "ESP32S3",
    "name": "Espressif-ESP32-S3-LCD-EV-Board_v1.5",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -45834,7 +46038,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&tft_timings_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_IO_EXPANDER), MP_ROM_PTR(&tft_io_expander_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_SCL), MP_ROM_PTR(DEFAULT_I2C_BUS_SCL) },",
-    "{ MP_ROM_QSTR(MP_QSTR_SDA), MP_ROM_PTR(DEFAULT_I2C_BUS_SDA) },"
+    "{ MP_ROM_QSTR(MP_QSTR_SDA), MP_ROM_PTR(DEFAULT_I2C_BUS_SDA) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "espressif_esp32s3_usb_otg_n8": {
@@ -45843,17 +46048,7 @@
    "mcu": "ESP32S3",
    "name": "ESP32-S3-USB-OTG-N8",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -46033,7 +46228,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espressif_esp8684_devkitc_02_n4": {
    "aliases": [],
@@ -47571,13 +47768,7 @@
    "mcu": "nRF52840",
    "name": "Espruino Bangle.js 2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -47749,7 +47940,9 @@
     }
    ],
    "port": "nordic",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "espruino_pico": {
    "aliases": [],
@@ -51787,6 +51980,204 @@
    "port": "atmel-samd",
    "unmapped": []
   },
+  "framework_inputmodule": {
+   "aliases": [],
+   "image": null,
+   "mcu": "rp2040",
+   "name": "Framework Laptop 16 Input Module",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO27",
+      "sda": "GPIO26"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": null
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "SLEEP"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "MUX_A"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "MUX_B"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "MUX_C"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "MUX_ENABLE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "BOOT_DONE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "KSO0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "KSO1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "KSO2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "KSO3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "KSO4"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "KSO5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "KSO6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "KSO7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "KSO8"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO20",
+     "names": [
+      "KSO9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO19",
+     "names": [
+      "KSO10"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "KSO11"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "KSO12"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "KSO13"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO23",
+     "names": [
+      "KSO14"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO22",
+     "names": [
+      "KSO15"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO24",
+     "names": [
+      "CAPS_LED"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO25",
+     "names": [
+      "BACKLIGHT",
+      "DIP1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO26",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO27",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO29",
+     "names": [
+      "SDB"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO28",
+     "names": [
+      "ANALOG_IN",
+      "INTB"
+     ]
+    }
+   ],
+   "port": "raspberrypi",
+   "unmapped": []
+  },
   "franzininho_wifi_wroom": {
    "aliases": [],
    "image": "Franzininho-wifi-wroom.jpg",
@@ -52279,17 +52670,7 @@
    "mcu": "ESP32",
    "name": "Freenove ESP32 Display 3.5 inch",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 480
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -52493,7 +52874,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "gemma_m0": {
    "aliases": [
@@ -54503,17 +54886,7 @@
    "mcu": "rp2040",
    "name": "Hack Club Sprig",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -54746,7 +55119,8 @@
     "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_CS), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_CS) },",
     "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_RESET), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_RESET) },",
     "{ MP_OBJ_NEW_QSTR(MP_QSTR_TFT_BACKLIGHT), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_BACKLIGHT) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_LITE), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_BACKLIGHT) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_LITE), MP_ROM_PTR(CIRCUITPY_BOARD_TFT_BACKLIGHT) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "hallowing_m0_express": {
@@ -54755,17 +55129,7 @@
    "mcu": "samd21g18",
    "name": "HalloWing M0 Express",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -54992,7 +55356,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hallowing_m4_express": {
    "aliases": [],
@@ -55000,17 +55366,7 @@
    "mcu": "samd51j19",
    "name": "Adafruit Hallowing M4 Express",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -55267,7 +55623,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hardkernel_odroid_go": {
    "aliases": [],
@@ -55275,17 +55633,7 @@
    "mcu": "ESP32",
    "name": "Hardkernel Odroid Go",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -55435,7 +55783,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "heiafr_picomo_v2": {
    "aliases": [],
@@ -55443,17 +55793,7 @@
    "mcu": "rp2040",
    "name": "HEIA-FR Picomo V2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 280,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -55693,7 +56033,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "heiafr_picomo_v3": {
    "aliases": [],
@@ -55701,17 +56043,7 @@
    "mcu": "rp2040",
    "name": "HEIA-FR Picomo V3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 280,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -55953,7 +56285,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "heltec_esp32s3_wifi_lora_v3": {
    "aliases": [],
@@ -55961,17 +56295,7 @@
    "mcu": "ESP32S3",
    "name": "Heltec ESP32-S3-WIFI-LoRa-V3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 1,
-      "height": 64,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -56285,7 +56609,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "heltec_vision_master_e290": {
    "aliases": [],
@@ -56293,17 +56619,7 @@
    "mcu": "ESP32S3",
    "name": "Heltec Vison Master E290",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 128,
-      "width": 296
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -56541,7 +56857,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "heltec_wireless_paper": {
    "aliases": [],
@@ -56549,17 +56867,7 @@
    "mcu": "ESP32S3",
    "name": "Heltec Wireless Paper",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 122,
-      "width": 250
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -56710,7 +57018,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hexky_s2": {
    "aliases": [],
@@ -56718,17 +57028,7 @@
    "mcu": "ESP32S2",
    "name": "HexKyS2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -56940,7 +57240,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hiibot_bluefi": {
    "aliases": [],
@@ -56948,17 +57250,7 @@
    "mcu": "nRF52840",
    "name": "HiiBot BlueFi",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -57328,7 +57620,9 @@
     }
    ],
    "port": "nordic",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hiibot_iots2": {
    "aliases": [],
@@ -57336,17 +57630,7 @@
    "mcu": "ESP32S2",
    "name": "IoTs2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -57573,7 +57857,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "huntercat_nfc": {
    "aliases": [],
@@ -57712,6 +57998,203 @@
    ],
    "port": "atmel-samd",
    "unmapped": []
+  },
+  "hwdesigns_crescent_city": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S3",
+   "name": "HW Designs Crescent City",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C",
+      "STEMMA_I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO18",
+      "sda": "GPIO8"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO44",
+      "tx": "GPIO43"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "IO5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "IO6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "IO7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "IO15"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "IO16"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "TX",
+      "IO43"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "RX",
+      "IO44"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "IO1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "IO13"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "IO39"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO37",
+     "names": [
+      "IO37"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO36",
+     "names": [
+      "IO36"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO35",
+     "names": [
+      "IO35"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "IO21"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "BUTTON",
+      "BOOT",
+      "IO0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO48",
+     "names": [
+      "NEOPIXEL",
+      "IO48"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "VOLTAGE_MONITOR",
+      "BATTERY"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "VBUS_SENSE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "OLED_SCK"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "OLED_MOSI"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "OLED_CS"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "OLED_DC"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "OLED_RESET"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "hxr_sao_dmm": {
    "aliases": [],
@@ -62742,17 +63225,7 @@
    "mcu": "rp2040",
    "name": "LILYGO T-DISPLAY",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -62971,7 +63444,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tdeck": {
    "aliases": [],
@@ -62979,17 +63454,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-Deck (Plus)",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -63248,7 +63713,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tdisplay_s3": {
    "aliases": [],
@@ -63256,17 +63723,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-DISPLAY S3 v1.2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 170,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -63478,7 +63935,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tdisplay_s3_pro": {
    "aliases": [],
@@ -63486,17 +63945,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-Display S3 Pro",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 480,
-      "width": 222
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -63775,7 +64224,8 @@
    ],
    "port": "espressif",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },"
+    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "lilygo_tdongle_s3": {
@@ -63784,17 +64234,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-Dongle S3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 80,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -63935,7 +64375,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tembed_esp32s3": {
    "aliases": [],
@@ -63943,17 +64385,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO TEMBED ESP32S3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 170,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -64213,7 +64645,245 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
+  },
+  "lilygo_tkeyboard_s3": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S3",
+   "name": "LILYGO T-Keyboard-S3",
+   "objects": {
+    "display": null,
+    "i2c": null,
+    "spi": {
+     "available": true,
+     "names": [
+      "SPI"
+     ],
+     "note": "no default pins configured; calling this may raise NotImplementedError",
+     "pins": null
+    },
+    "stemma_i2c": null,
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO44",
+      "tx": "GPIO43"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "IO1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "IO2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "IO4"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "IO5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "IO6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "IO7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "IO8"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "IO15"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "IO16"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO17",
+     "names": [
+      "IO17"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO18",
+     "names": [
+      "IO18"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO40",
+     "names": [
+      "IO40"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO41",
+     "names": [
+      "IO41"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO42",
+     "names": [
+      "IO42"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "KEY1",
+      "IO10"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "KEY2",
+      "IO9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO46",
+     "names": [
+      "KEY3",
+      "IO46"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "KEY4",
+      "IO3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO47",
+     "names": [
+      "TFT_SCK",
+      "SCK",
+      "IO47"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO48",
+     "names": [
+      "TFT_MOSI",
+      "MOSI",
+      "IO48"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO45",
+     "names": [
+      "IO45"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO38",
+     "names": [
+      "TFT_RST",
+      "IO38"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "TFT_BL",
+      "TFT_BACKLIGHT",
+      "IO39"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "TFT_CS1",
+      "IO12"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "TFT_CS2",
+      "IO13"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO14",
+     "names": [
+      "TFT_CS3",
+      "IO14"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "TFT_CS4",
+      "IO21"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "NEOPIXEL",
+      "IO11"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "TX",
+      "IO43"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "RX",
+      "IO44"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_DC), MP_ROM_PTR(&board_tft_dc) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tqt_pro_nopsram": {
    "aliases": [],
@@ -64221,17 +64891,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-QT PRO NO PSRAM",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -64392,7 +65052,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_tqt_pro_psram": {
    "aliases": [],
@@ -64400,17 +65062,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-QT PRO PSRAM",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -64571,7 +65223,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_ttgo_t-01c3": {
    "aliases": [],
@@ -65221,17 +65875,7 @@
    "mcu": "ESP32S2",
    "name": "LILYGO TTGO T8 ESP32-S2 w/Display",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -65463,7 +66107,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_ttgo_tdisplay_esp32_16m": {
    "aliases": [],
@@ -65471,17 +66117,7 @@
    "mcu": "ESP32",
    "name": "LILYGO TTGO T-DISPLAY v1.1",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -65631,7 +66267,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_ttgo_tdisplay_esp32_4m": {
    "aliases": [],
@@ -65639,17 +66277,7 @@
    "mcu": "ESP32",
    "name": "LILYGO TTGO T-DISPLAY v1.1 4M",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -65811,7 +66439,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_twatch_2020_v3": {
    "aliases": [],
@@ -65819,17 +66449,7 @@
    "mcu": "ESP32",
    "name": "Lilygo T-watch 2020 V3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -65997,7 +66617,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lilygo_twatch_s3": {
    "aliases": [],
@@ -66005,17 +66627,7 @@
    "mcu": "ESP32S3",
    "name": "LILYGO T-Watch-S3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -66237,7 +66849,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "loc_ber_m4_base_board": {
    "aliases": [],
@@ -67054,17 +67668,7 @@
    "mcu": "ESP32S2-S2FN4R2",
    "name": "S2Pico",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 1,
-      "height": 32,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -67258,7 +67862,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lolin_s3": {
    "aliases": [],
@@ -67834,17 +68440,7 @@
    "mcu": "ESP32S3",
    "name": "LOLIN S3 MINI PRO 4MB Flash 2MB PSRAM",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -68037,7 +68633,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "lolin_s3_pro": {
    "aliases": [],
@@ -69052,17 +69650,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack AtomS3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -69207,7 +69795,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_atoms3_lite": {
    "aliases": [],
@@ -69329,17 +69919,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack AtomS3R",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -69489,7 +70069,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_atoms3u": {
    "aliases": [],
@@ -69597,17 +70179,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack Cardputer",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -69843,7 +70415,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_cardputer_ros": {
    "aliases": [],
@@ -69851,17 +70425,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack Cardputer (ROS version)",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -70097,7 +70661,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_core2": {
    "aliases": [],
@@ -70105,17 +70671,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Core2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -70341,7 +70897,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_core_basic": {
    "aliases": [],
@@ -70349,17 +70907,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Core Basic",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -70592,7 +71140,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_core_fire": {
    "aliases": [],
@@ -70600,17 +71150,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Core Fire",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -70827,7 +71367,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_cores3": {
    "aliases": [],
@@ -70835,17 +71377,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack CoreS3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -71116,7 +71648,8 @@
    ],
    "port": "espressif",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },"
+    "{ MP_ROM_QSTR(MP_QSTR_CAMERA_DATA), MP_ROM_PTR(&camera_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "m5stack_cores3_se": {
@@ -71125,17 +71658,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack CoreS3 SE",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -71340,7 +71863,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_dial": {
    "aliases": [],
@@ -71348,17 +71873,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack Dial",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -71534,7 +72049,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_dinmeter": {
    "aliases": [],
@@ -71542,17 +72059,7 @@
    "mcu": "ESP32S3",
    "name": "M5Stack DinMeter",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -71710,7 +72217,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_m5paper": {
    "aliases": [],
@@ -72368,17 +72877,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Stick C",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 160,
-      "width": 80
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -72530,7 +73029,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_stick_c_plus": {
    "aliases": [],
@@ -72538,17 +73039,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Stick C Plus",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 135
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -72706,7 +73197,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_stick_c_plus2": {
    "aliases": [],
@@ -72714,17 +73207,7 @@
    "mcu": "ESP32",
    "name": "M5Stack Stick C Plus2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 135
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -72904,7 +73387,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_tab5": {
    "aliases": [],
@@ -72912,13 +73397,7 @@
    "mcu": "ESP32P4",
    "name": "M5Stack Tab5",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -73281,7 +73760,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "m5stack_timer_camera_x": {
    "aliases": [],
@@ -74801,17 +75282,7 @@
    "mcu": "nRF52840",
    "name": "Makerdiary nRF52840 M.2 Developer Kit",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -75138,7 +75609,9 @@
     }
    ],
    "port": "nordic",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "makerdiary_nrf52840_mdk": {
    "aliases": [],
@@ -75526,13 +75999,7 @@
    "mcu": "ESP32S3",
    "name": "MakerFabs-ESP32-S3-Parallel-TFT-With-Touch-7inch",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -75672,7 +76139,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_TFT_PINS), MP_ROM_PTR(&tft_pins_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings800_dict) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS800), MP_ROM_PTR(&timings800_dict) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS1024), MP_ROM_PTR(&timings1024_dict) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS1024), MP_ROM_PTR(&timings1024_dict) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "makergo_esp32c3_supermini": {
@@ -77335,17 +77803,7 @@
    "mcu": "STM32F401xE",
    "name": "MEOWBIT",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -77518,14 +77976,16 @@
      "mcu_pin": "PC12",
      "names": [
       "MOSI",
-      "P15"
+      "P15",
+      "SD_CLK"
      ]
     },
     {
      "mcu_pin": "PC11",
      "names": [
       "MISO",
-      "P14"
+      "P14",
+      "SD_D3"
      ]
     },
     {
@@ -77600,11 +78060,24 @@
      "names": [
       "P3"
      ]
+    },
+    {
+     "mcu_pin": "PD02",
+     "names": [
+      "SD_CMD"
+     ]
+    },
+    {
+     "mcu_pin": "PC08",
+     "names": [
+      "SD_D0"
+     ]
     }
    ],
    "port": "stm",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_INTERNAL_SPI), MP_ROM_PTR(&supervisor_flash_spi_bus) },"
+    "{ MP_ROM_QSTR(MP_QSTR_INTERNAL_SPI), MP_ROM_PTR(&supervisor_flash_spi_bus) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "meowmeow": {
@@ -79199,11 +79672,11 @@
    "port": "nordic",
    "unmapped": []
   },
-  "microchip_curiosity_circuitpython": {
+  "microchip_pykit_explorer": {
    "aliases": [],
-   "image": "microchip_curiosity_circuitpython.jpg",
+   "image": null,
    "mcu": "same51j20",
-   "name": "Microchip Curiosity CircuitPython",
+   "name": "Microchip PyKit Explorer",
    "objects": {
     "display": null,
     "i2c": {
@@ -80677,18 +81150,7 @@
    "mcu": "samd51g19",
    "name": "Adafruit Monster M4SK",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY",
-      "RIGHT_DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -80842,7 +81304,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "moonyard_equinox": {
    "aliases": [],
@@ -81149,17 +81613,7 @@
    "mcu": "ESP32S2",
    "name": "MORPHEANS MorphESP-240",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": false,
      "names": [],
@@ -81364,7 +81818,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "mtm_computer": {
    "aliases": [],
@@ -85899,17 +86355,7 @@
    "mcu": "nRF52840",
    "name": "Open Hardware Summit 2020 Badge",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -86024,7 +86470,9 @@
     }
    ],
    "port": "nordic",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "omnimo_nrf52840": {
    "aliases": [],
@@ -86333,17 +86781,7 @@
    "mcu": "samd51j19",
    "name": "The Open Book Feather",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 400,
-      "width": 300
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -86634,7 +87072,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "openmv_h7": {
    "aliases": [],
@@ -86961,17 +87401,7 @@
    "mcu": "ESP32",
    "name": "Oxocard Artwork",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -87113,7 +87543,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "oxocard_connect": {
    "aliases": [],
@@ -87121,17 +87553,7 @@
    "mcu": "ESP32",
    "name": "Oxocard Connect",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -87290,7 +87712,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "oxocard_galaxy": {
    "aliases": [],
@@ -87298,17 +87722,7 @@
    "mcu": "ESP32",
    "name": "Oxocard Galaxy",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -87450,7 +87864,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "oxocard_science": {
    "aliases": [],
@@ -87458,17 +87874,7 @@
    "mcu": "ESP32",
    "name": "Oxocard Science",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -87610,7 +88016,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "p1am_200": {
    "aliases": [],
@@ -87922,17 +88330,7 @@
    "mcu": "rp2040",
    "name": "Pajenicko PicoPad",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -88178,7 +88576,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "particle_argon": {
    "aliases": [],
@@ -91165,17 +91565,7 @@
    "mcu": "samd21e18",
    "name": "PewPew LCD",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -91293,7 +91683,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pewpew_m4": {
    "aliases": [],
@@ -91301,17 +91693,7 @@
    "mcu": "samd51g19",
    "name": "PewPew M4",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -91474,7 +91856,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "picoplanet": {
    "aliases": [],
@@ -91825,17 +92209,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni Badger 2040",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 128,
-      "width": 296
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -92025,7 +92399,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_badger2040w": {
    "aliases": [],
@@ -92033,17 +92409,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni Badger 2040 W",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 128,
-      "width": 296
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -92274,7 +92640,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_badger2350": {
    "aliases": [],
@@ -92282,17 +92650,7 @@
    "mcu": "rp2350a",
    "name": "Pimoroni Badger 2350",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 176,
-      "width": 264
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -92505,7 +92863,8 @@
    ],
    "port": "raspberrypi",
    "unmapped": [
-    "{ MP_ROM_QSTR(MP_QSTR_display), MP_ROM_PTR(&display_module) },"
+    "{ MP_ROM_QSTR(MP_QSTR_display), MP_ROM_PTR(&display_module) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "pimoroni_explorer2350": {
@@ -92514,17 +92873,7 @@
    "mcu": "rp2350b",
    "name": "Pimoroni Explorer",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -92848,7 +93197,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_inky_frame_5_7": {
    "aliases": [],
@@ -92856,17 +93207,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni Inky Frame 5.7",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 448,
-      "width": 600
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -93101,7 +93442,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_inky_frame_7_3": {
    "aliases": [],
@@ -93109,17 +93452,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni Inky Frame 7.3",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 480,
-      "width": 800
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -93360,7 +93693,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_interstate75": {
    "aliases": [],
@@ -94472,13 +94807,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni Pico dv Base",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "framebuffer_display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -94710,7 +95039,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_pico_dv_base_w": {
    "aliases": [],
@@ -95904,17 +96235,7 @@
    "mcu": "rp2040",
    "name": "Pimoroni PicoSystem",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -96087,7 +96408,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pimoroni_plasma2040": {
    "aliases": [],
@@ -98491,17 +98814,7 @@
    "mcu": "samd51j19",
    "name": "Adafruit Pybadge",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -98774,7 +99087,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pyboard_v11": {
    "aliases": [],
@@ -100124,17 +100439,7 @@
    "mcu": "samd51j19",
    "name": "Adafruit PyGamer",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -100420,7 +100725,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pyportal": {
    "aliases": [
@@ -100430,17 +100737,7 @@
    "mcu": "samd51j20",
    "name": "Adafruit PyPortal",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -100720,7 +101017,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pyportal_titano": {
    "aliases": [],
@@ -100728,17 +101027,7 @@
    "mcu": "samd51j20",
    "name": "Adafruit PyPortal Titano",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 480
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -101018,7 +101307,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "pyruler": {
    "aliases": [],
@@ -105115,17 +105406,7 @@
    "mcu": "samd51p19",
    "name": "Seeeduino Wio Terminal",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -105538,7 +105819,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "seeeduino_xiao": {
    "aliases": [],
@@ -113864,17 +114147,7 @@
    "mcu": "ESP32-C3FH4",
    "name": "Spotpear ESP32C3 LCD 1.44",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -113985,7 +114258,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "spotpear_esp32c3_lcd_1_69": {
    "aliases": [],
@@ -113993,17 +114268,7 @@
    "mcu": "ESP32-C3FH4",
    "name": "Spotpear ESP32C3 LCD 1.69",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 280
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -114126,7 +114391,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "spresense": {
    "aliases": [],
@@ -114438,17 +114705,7 @@
    "mcu": "ESP32-PICO-D4",
    "name": "SQFMI Watchy",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 200,
-      "width": 200
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -114576,7 +114833,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "ssci_isp1807_dev_board": {
    "aliases": [],
@@ -117775,17 +118034,7 @@
    "mcu": "ESP32-C3FN4",
    "name": "Sunton ESP32-2424S012",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -117906,7 +118155,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "sunton_esp32_2432S024C": {
    "aliases": [],
@@ -117914,17 +118165,7 @@
    "mcu": "ESP32-D0WD-V3",
    "name": "sunton_esp32_2432S024C",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -118109,7 +118350,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "sunton_esp32_2432S028": {
    "aliases": [],
@@ -118117,17 +118360,7 @@
    "mcu": "ESP32",
    "name": "sunton_esp32_2432S028",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -118337,7 +118570,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "sunton_esp32_2432S032C": {
    "aliases": [],
@@ -118345,17 +118580,7 @@
    "mcu": "ESP32",
    "name": "sunton_esp32_2432S032C",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -118541,7 +118766,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "sunton_esp32_8048S050": {
    "aliases": [],
@@ -118549,13 +118776,7 @@
    "mcu": "ESP32S3",
    "name": "Sunton-ESP32-8048S050",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -118712,7 +118933,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_green), MP_ROM_PTR(&tft_g_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_blue), MP_ROM_PTR(&tft_b_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_PINS), MP_ROM_PTR(&tft_pins_dict) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings_dict) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings_dict) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "sunton_esp32_8048S070": {
@@ -118721,13 +118943,7 @@
    "mcu": "ESP32S3",
    "name": "Sunton-ESP32-8048S070",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -118884,7 +119100,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_green), MP_ROM_PTR(&tft_g_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_blue), MP_ROM_PTR(&tft_b_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_PINS), MP_ROM_PTR(&tft_pins_dict) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings_dict) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&timings_dict) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "supermini_nrf52840": {
@@ -122628,17 +122845,7 @@
    "mcu": "rp2040",
    "name": "TinyCircuits Thumby",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 1,
-      "height": 40,
-      "width": 72
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -122745,7 +122952,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_OLED_DC), MP_ROM_PTR(CIRCUITPY_BOARD_OLED_DC) },",
     "{ MP_ROM_QSTR(MP_QSTR_OLED_RESET), MP_ROM_PTR(CIRCUITPY_BOARD_OLED_RESET) },",
     "{ MP_ROM_QSTR(MP_QSTR_SCK), MP_ROM_PTR(DEFAULT_SPI_BUS_SCK) },",
-    "{ MP_ROM_QSTR(MP_QSTR_MOSI), MP_ROM_PTR(DEFAULT_SPI_BUS_MOSI) },"
+    "{ MP_ROM_QSTR(MP_QSTR_MOSI), MP_ROM_PTR(DEFAULT_SPI_BUS_MOSI) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "tinycircuits_thumby_color": {
@@ -122754,17 +122962,7 @@
    "mcu": "rp2350",
    "name": "TinyCircuits Thumby Color",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -122901,7 +123099,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_LCD_SCK), MP_ROM_PTR(DEFAULT_SPI_BUS_SCK) },",
     "{ MP_ROM_QSTR(MP_QSTR_LCD_MOSI), MP_ROM_PTR(DEFAULT_SPI_BUS_MOSI) },",
     "{ MP_ROM_QSTR(MP_QSTR_SDA), MP_ROM_PTR(DEFAULT_I2C_BUS_SDA) },",
-    "{ MP_ROM_QSTR(MP_QSTR_SCL), MP_ROM_PTR(DEFAULT_I2C_BUS_SCL) },"
+    "{ MP_ROM_QSTR(MP_QSTR_SCL), MP_ROM_PTR(DEFAULT_I2C_BUS_SCL) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "trellis_m4_express": {
@@ -123954,17 +124153,7 @@
    "mcu": "samd21e18",
    "name": "uGame10",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 128,
-      "width": 128
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -124087,7 +124276,9 @@
     }
    ],
    "port": "atmel-samd",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "ugame22": {
    "aliases": [],
@@ -124095,17 +124286,7 @@
    "mcu": "rp2040",
    "name": "uGame22",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -124233,7 +124414,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "unexpectedmaker_bling": {
    "aliases": [],
@@ -126029,6 +126212,292 @@
      "names": [
       "IO4",
       "AMB"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": []
+  },
+  "unexpectedmaker_feathers31d": {
+   "aliases": [],
+   "image": null,
+   "mcu": "ESP32S31",
+   "name": "FeatherS31[D]",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C",
+      "STEMMA_I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO6",
+      "sda": "GPIO7"
+     }
+    },
+    "spi": {
+     "available": true,
+     "names": [
+      "SPI"
+     ],
+     "note": null,
+     "pins": {
+      "miso": "GPIO5",
+      "mosi": "GPIO4",
+      "sck": "GPIO2"
+     }
+    },
+    "stemma_i2c": {
+     "available": true,
+     "names": [
+      "I2C2",
+      "STEMMA_I2C2"
+     ],
+     "note": "guessed pins (position 1); not confirmed in board.c",
+     "pins": {
+      "scl": "GPIO15",
+      "sda": "GPIO16"
+     }
+    },
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO59",
+      "tx": "GPIO58"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "IO8",
+      "D14"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "IO9",
+      "D15"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO46",
+     "names": [
+      "IO46",
+      "A2",
+      "D16"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO47",
+     "names": [
+      "IO47",
+      "A3",
+      "D17"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO48",
+     "names": [
+      "IO48",
+      "A4",
+      "D18"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO49",
+     "names": [
+      "IO49",
+      "A5",
+      "D19"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "IO2",
+      "SCK",
+      "D25"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "IO4",
+      "MOSI",
+      "D24"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "IO5",
+      "MISO",
+      "D23"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO59",
+     "names": [
+      "IO59",
+      "D0",
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO58",
+     "names": [
+      "IO58",
+      "D1",
+      "TX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "SDA",
+      "IO7",
+      "D21"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "SCL",
+      "IO6",
+      "D22"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO19",
+     "names": [
+      "IO19",
+      "D5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO20",
+     "names": [
+      "IO20",
+      "D6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "IO21",
+      "D9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO22",
+     "names": [
+      "IO22",
+      "D10"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO23",
+     "names": [
+      "IO23",
+      "D11"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO24",
+     "names": [
+      "IO24",
+      "D12"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO25",
+     "names": [
+      "IO25",
+      "D13"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO61",
+     "names": [
+      "IO61",
+      "BOOT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO13",
+     "names": [
+      "IO13",
+      "LED"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "IO15",
+      "SCL2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO16",
+     "names": [
+      "IO16",
+      "SDA2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "FG_INT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "VBUS",
+      "VBUS_SENSE"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO44",
+     "names": [
+      "NEOPIXEL_POWER",
+      "LDO2",
+      "IO44"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO45",
+     "names": [
+      "NEOPIXEL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO43",
+     "names": [
+      "IO43",
+      "AMB"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO50",
+     "names": [
+      "ANT_SWITCH"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO40",
+     "names": [
+      "USB_SW"
      ]
     }
    ],
@@ -129959,17 +130428,7 @@
    "mcu": "ESP32",
    "name": "VIDI X V1.1",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -130207,7 +130666,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "warmbit_bluepixel": {
    "aliases": [],
@@ -130359,17 +130820,7 @@
    "mcu": "ESP32-C5",
    "name": "Waveshare ESP32-C5 LCD 1.47",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 172
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -130510,7 +130961,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_c6_lcd_1_47": {
    "aliases": [],
@@ -130518,17 +130971,7 @@
    "mcu": "ESP32-C6FH4",
    "name": "Waveshare ESP32-C6 LCD 1.47",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 172
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -130703,7 +131146,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s2_pico_lcd": {
    "aliases": [],
@@ -130711,17 +131156,7 @@
    "mcu": "ESP32S2",
    "name": "Waveshare ESP32-S2-Pico-LCD",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 80,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -130970,25 +131405,17 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_amoled_175": {
    "aliases": [],
-   "image": null,
+   "image": "waveshare_esp32_s3_amoled_175.jpg",
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-Touch-AMOLED-1.75",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 466,
-      "width": 466
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -131188,25 +131615,17 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_amoled_175c": {
    "aliases": [],
-   "image": null,
+   "image": "waveshare_esp32_s3_amoled_175c.jpg",
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-Touch-AMOLED-1.75C",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 466,
-      "width": 466
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -131409,7 +131828,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_amoled_241": {
    "aliases": [],
@@ -131417,17 +131838,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-Touch-AMOLED-2.41",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 450,
-      "width": 600
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": null,
     "spi": null,
     "stemma_i2c": null,
@@ -131652,7 +132063,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_eth": {
    "aliases": [],
@@ -131923,17 +132336,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-GEEK",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -132136,7 +132539,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_lcd_1_28": {
    "aliases": [],
@@ -132144,17 +132549,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32S3 LCD 1.28",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -132414,7 +132809,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_lcd_1_47": {
    "aliases": [],
@@ -132422,17 +132819,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3 LCD 1.47",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 172
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -132600,7 +132987,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_matrix": {
    "aliases": [],
@@ -133589,17 +133978,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3 Touch LCD 1.47",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 320,
-      "width": 172
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -133796,7 +134175,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_touch_lcd_1_69": {
    "aliases": [],
@@ -133804,17 +134185,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-Touch-LCD-1.69",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 280,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -133932,7 +134303,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_touch_lcd_2": {
    "aliases": [],
@@ -133940,17 +134313,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32S3 Touch LCD 2",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -134209,7 +134572,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_touch_lcd_2_1": {
    "aliases": [],
@@ -134217,13 +134582,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3-Touch-LCD-2.1",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": null,
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -134354,7 +134713,8 @@
     "{ MP_ROM_QSTR(MP_QSTR_green), MP_ROM_PTR(&tft_g_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_blue), MP_ROM_PTR(&tft_b_pins) },",
     "{ MP_ROM_QSTR(MP_QSTR_TFT_PINS), MP_ROM_PTR(&tft_pins_dict) },",
-    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&tft_timings_dict) },"
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_TIMINGS), MP_ROM_PTR(&tft_timings_dict) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
   },
   "waveshare_esp32_s3_touch_lcd_2_8": {
@@ -134363,17 +134723,7 @@
    "mcu": "ESP32S3",
    "name": "Waveshare ESP32-S3 Touch LCD 2.8",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 240,
-      "width": 320
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -134619,7 +134969,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_esp32_s3_zero": {
    "aliases": [],
@@ -135142,17 +135494,7 @@
    "mcu": "rp2040",
    "name": "Waveshare RP2040-GEEK",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -135345,7 +135687,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_rp2040_lcd_0_96": {
    "aliases": [],
@@ -135353,17 +135697,7 @@
    "mcu": "rp2040",
    "name": "Waveshare RP2040-LCD-0.96",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 80,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": false,
      "names": [],
@@ -135590,7 +135924,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_rp2040_lcd_1_28": {
    "aliases": [],
@@ -137312,17 +137648,7 @@
    "mcu": "rp2350",
    "name": "Waveshare RP2350-GEEK",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 135,
-      "width": 240
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": true,
      "names": [
@@ -137515,7 +137841,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_rp2350_lcd_0_96": {
    "aliases": [],
@@ -137523,17 +137851,7 @@
    "mcu": "rp2350",
    "name": "Waveshare RP2350-LCD-0.96",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": 16,
-      "height": 80,
-      "width": 160
-     },
-     "variant": "display"
-    },
+    "display": null,
     "i2c": {
      "available": false,
      "names": [],
@@ -137760,7 +138078,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "waveshare_rp2350_lcd_1_28": {
    "aliases": [],
@@ -142605,17 +142925,7 @@
    "mcu": "ESP32-C3",
    "name": "Xteink X4",
    "objects": {
-    "display": {
-     "names": [
-      "DISPLAY"
-     ],
-     "size": {
-      "color_depth": null,
-      "height": 480,
-      "width": 800
-     },
-     "variant": "epaper_display"
-    },
+    "display": null,
     "i2c": null,
     "spi": {
      "available": true,
@@ -142723,7 +143033,9 @@
     }
    ],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "yd_esp32_s3_n16r8": {
    "aliases": [],
@@ -143238,7 +143550,9 @@
    "other_objects": [],
    "pins": [],
    "port": "espressif",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
+   ]
   },
   "yoto_player_v3": {
    "aliases": [],
@@ -143433,8 +143747,8 @@
    "unmapped": []
   }
  },
- "cp_sha": "dcbc2e4",
- "generated": "2026-11-30T06:25:31Z",
+ "cp_sha": "d3ee9fe",
+ "generated": "2026-12-07T06:24:42Z",
  "skipped": {
   "adafruit_circuitplayground_bluefruit_zephyr": {
    "port": "zephyr-cp",
