@@ -11133,7 +11133,7 @@
   },
   "adafruit_newxie_nine": {
    "aliases": [],
-   "image": null,
+   "image": "adafruit_newxie_nine.jpg",
    "mcu": "ESP32S3",
    "name": "Adafruit Newxie Nine",
    "objects": {
@@ -11174,7 +11174,19 @@
      }
     }
    },
-   "other_objects": [],
+   "other_objects": [
+    {
+     "names": [
+      "SPI2"
+     ],
+     "note": "guessed pins (position 1); not confirmed in board.c",
+     "pins": {
+      "clock": "GPIO16",
+      "mosi": "GPIO17"
+     },
+     "singleton": "board_spi2_obj"
+    }
+   ],
    "pins": [
     {
      "mcu_pin": "GPIO0",
@@ -11232,12 +11244,6 @@
      "mcu_pin": "GPIO17",
      "names": [
       "TFT_MOSI2"
-     ]
-    },
-    {
-     "mcu_pin": "GPIO15",
-     "names": [
-      "TFT_DC"
      ]
     },
     {
@@ -11425,8 +11431,10 @@
    ],
    "port": "espressif",
    "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_TFT_DC), MP_ROM_PTR(&board_tft_dc) },",
     "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_displays[0]) },",
-    "{ MP_ROM_QSTR(MP_QSTR_DISPLAYS), MP_ROM_PTR(&displays_tuple) },"
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAYS), MP_ROM_PTR(&displays_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_BACKLIGHTS), MP_ROM_PTR(&backlights_tuple) },"
    ]
   },
   "adafruit_p4gpio": {
@@ -52972,6 +52980,132 @@
    "port": "atmel-samd",
    "unmapped": []
   },
+  "generic_esp32c5_mini": {
+   "aliases": [],
+   "image": "generic_esp32c5_mini.jpg",
+   "mcu": "ESP32C5",
+   "name": "Generic ESP32-C5-Mini",
+   "objects": {
+    "display": null,
+    "i2c": null,
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO12",
+      "tx": "GPIO11"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "IO0"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "IO1"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "IO2"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "IO3"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO4",
+     "names": [
+      "IO4"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO5",
+     "names": [
+      "IO5"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO6",
+     "names": [
+      "IO6"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO7",
+     "names": [
+      "IO7"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO8",
+     "names": [
+      "IO8"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO9",
+     "names": [
+      "IO9"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO10",
+     "names": [
+      "IO10"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO15",
+     "names": [
+      "IO15"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO11",
+     "names": [
+      "TX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO12",
+     "names": [
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO23",
+     "names": [
+      "LED"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO28",
+     "names": [
+      "BUTTON",
+      "BOOT",
+      "IO28"
+     ]
+    }
+   ],
+   "port": "espressif",
+   "unmapped": []
+  },
   "generic_esp32s3_supermini": {
    "aliases": [],
    "image": "generic_esp32s3_supermini.jpg",
@@ -58001,7 +58135,7 @@
   },
   "hwdesigns_crescent_city": {
    "aliases": [],
-   "image": null,
+   "image": "hwdesigns_crescent_city.jpg",
    "mcu": "ESP32S3",
    "name": "HW Designs Crescent City",
    "objects": {
@@ -79674,7 +79808,7 @@
   },
   "microchip_pykit_explorer": {
    "aliases": [],
-   "image": null,
+   "image": "microchip_pykit_explorer.jpg",
    "mcu": "same51j20",
    "name": "Microchip PyKit Explorer",
    "objects": {
@@ -143747,8 +143881,8 @@
    "unmapped": []
   }
  },
- "cp_sha": "d3ee9fe",
- "generated": "2026-12-07T06:24:42Z",
+ "cp_sha": "9a62b60",
+ "generated": "2026-12-14T06:28:35Z",
  "skipped": {
   "adafruit_circuitplayground_bluefruit_zephyr": {
    "port": "zephyr-cp",
