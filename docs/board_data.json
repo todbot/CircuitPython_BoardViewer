@@ -4490,12 +4490,6 @@
       "D35",
       "VOLTAGE_MONITOR"
      ]
-    },
-    {
-     "mcu_pin": "GPIO0",
-     "names": [
-      "NEOPIXEL"
-     ]
     }
    ],
    "port": "espressif",
@@ -6791,7 +6785,9 @@
     }
    ],
    "port": "raspberrypi",
-   "unmapped": []
+   "unmapped": [
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&picodvi_board_display) },"
+   ]
   },
   "adafruit_feather_rp2350_adalogger": {
    "aliases": [],
@@ -7544,7 +7540,8 @@
    ],
    "port": "raspberrypi",
    "unmapped": [
-    "{ MP_OBJ_NEW_QSTR(MP_QSTR_SDIO_DATA), MP_ROM_PTR(&sdio_data_tuple) },"
+    "{ MP_OBJ_NEW_QSTR(MP_QSTR_SDIO_DATA), MP_ROM_PTR(&sdio_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&picodvi_board_display) },"
    ]
   },
   "adafruit_funhouse": {
@@ -10972,7 +10969,8 @@
    ],
    "port": "raspberrypi",
    "unmapped": [
-    "{ MP_OBJ_NEW_QSTR(MP_QSTR_SDIO_DATA), MP_ROM_PTR(&sdio_data_tuple) },"
+    "{ MP_OBJ_NEW_QSTR(MP_QSTR_SDIO_DATA), MP_ROM_PTR(&sdio_data_tuple) },",
+    "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&picodvi_board_display) },"
    ]
   },
   "adafruit_mini_sparkle_motion": {
@@ -39254,7 +39252,7 @@
    "aliases": [],
    "image": "espressif_esp32_devkitc_v4_wroom_32e.jpg",
    "mcu": "ESP32",
-   "name": "Espressif ESP32 DevKitc V4 WROOM-32E",
+   "name": "Espressif ESP32 DevKitC V4 WROOM-32E",
    "objects": {
     "display": null,
     "i2c": {
@@ -39501,7 +39499,7 @@
    "aliases": [],
    "image": "espressif_esp32_devkitc_v4_wrover.jpg",
    "mcu": "ESP32",
-   "name": "Espressif ESP32 DevKitc V4 WROVER",
+   "name": "Espressif ESP32 DevKitC V4 WROVER",
    "objects": {
     "display": null,
     "i2c": {
@@ -56751,7 +56749,7 @@
    "aliases": [],
    "image": "heltec_vision_master_e290.jpg",
    "mcu": "ESP32S3",
-   "name": "Heltec Vison Master E290",
+   "name": "Heltec Vision Master E290",
    "objects": {
     "display": null,
     "i2c": {
@@ -66346,6 +66344,12 @@
      ]
     },
     {
+     "mcu_pin": "GPIO36",
+     "names": [
+      "IO36"
+     ]
+    },
+    {
      "mcu_pin": "GPIO37",
      "names": [
       "IO37"
@@ -66355,6 +66359,12 @@
      "mcu_pin": "GPIO38",
      "names": [
       "IO38"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO39",
+     "names": [
+      "IO39"
      ]
     },
     {
@@ -126354,7 +126364,7 @@
   },
   "unexpectedmaker_feathers31d": {
    "aliases": [],
-   "image": null,
+   "image": "unexpectedmaker_feathers31d.jpg",
    "mcu": "ESP32S31",
    "name": "FeatherS31[D]",
    "objects": {
@@ -143881,8 +143891,8 @@
    "unmapped": []
   }
  },
- "cp_sha": "9a62b60",
- "generated": "2026-12-14T06:28:35Z",
+ "cp_sha": "de6745c",
+ "generated": "2026-12-21T06:21:50Z",
  "skipped": {
   "adafruit_circuitplayground_bluefruit_zephyr": {
    "port": "zephyr-cp",
