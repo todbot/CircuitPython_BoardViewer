@@ -42454,7 +42454,7 @@
   },
   "espressif_esp32s31_korvo_1": {
    "aliases": [],
-   "image": null,
+   "image": "espressif_esp32s31_korvo_1.jpg",
    "mcu": "ESP32S31",
    "name": "ESP32-S31-Korvo-1",
    "objects": {
@@ -86617,6 +86617,119 @@
    "unmapped": [
     "{ MP_ROM_QSTR(MP_QSTR_DISPLAY), MP_ROM_PTR(&board_display) },"
    ]
+  },
+  "omnimc_sensor_board": {
+   "aliases": [],
+   "image": null,
+   "mcu": "rp2350a",
+   "name": "OmniMC Sensor Board RP2354",
+   "objects": {
+    "display": null,
+    "i2c": {
+     "available": true,
+     "names": [
+      "I2C",
+      "STEMMA_I2C"
+     ],
+     "note": null,
+     "pins": {
+      "scl": "GPIO3",
+      "sda": "GPIO2"
+     }
+    },
+    "spi": null,
+    "stemma_i2c": null,
+    "uart": {
+     "available": true,
+     "names": [
+      "UART"
+     ],
+     "note": null,
+     "pins": {
+      "rx": "GPIO1",
+      "tx": "GPIO0"
+     }
+    }
+   },
+   "other_objects": [],
+   "pins": [
+    {
+     "mcu_pin": "GPIO26",
+     "names": [
+      "A0",
+      "AIN"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO27",
+     "names": [
+      "A1",
+      "BUTTON"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO28",
+     "names": [
+      "A2",
+      "HEATER"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO29",
+     "names": [
+      "A3",
+      "I3C_INT"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO24",
+     "names": [
+      "D24",
+      "I3C_SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO25",
+     "names": [
+      "D25",
+      "I3C_SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO1",
+     "names": [
+      "D0",
+      "RX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO0",
+     "names": [
+      "D1",
+      "TX"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO2",
+     "names": [
+      "SDA"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO3",
+     "names": [
+      "SCL"
+     ]
+    },
+    {
+     "mcu_pin": "GPIO21",
+     "names": [
+      "NEOPIXEL"
+     ]
+    }
+   ],
+   "port": "raspberrypi",
+   "unmapped": []
   },
   "omnimo_nrf52840": {
    "aliases": [],
@@ -143891,8 +144004,8 @@
    "unmapped": []
   }
  },
- "cp_sha": "de6745c",
- "generated": "2026-12-21T06:21:50Z",
+ "cp_sha": "1db7e25",
+ "generated": "2026-12-28T06:22:26Z",
  "skipped": {
   "adafruit_circuitplayground_bluefruit_zephyr": {
    "port": "zephyr-cp",
